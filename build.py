@@ -45,6 +45,29 @@ WA = f'https://wa.me/{WA_NUM}'
 TEL = e(SITE.get('whatsapp_affiche'))
 MAIL = e(SITE.get('email'))
 
+ICONES = {
+    'facebook': ('Facebook', '<path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.9-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/>'),
+    'instagram': ('Instagram', '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/>'),
+    'linkedin': ('LinkedIn', '<path fill="currentColor" d="M4 9h3v11H4zM5.5 4a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h3v1.6c.5-.9 1.7-1.8 3.4-1.8 3.2 0 3.6 2.1 3.6 4.8V20h-3v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V20h-3z"/>'),
+    'tiktok': ('TikTok', '<path fill="currentColor" d="M16 3c.4 2.3 1.9 3.8 4 4v3.2c-1.5 0-2.9-.5-4-1.2V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/>'),
+    'youtube': ('YouTube', '<path fill="currentColor" fill-rule="evenodd" d="M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4zm4 4v6l5-3z"/>'),
+    'x': ('X', '<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'),
+}
+
+
+def reseaux(cls='social'):
+    out = []
+    for k, u in (SITE.get('reseaux') or {}).items():
+        u = str(u or '').strip()
+        if not u or k not in ICONES:
+            continue
+        if not u.startswith('http'):
+            u = 'https://' + u
+        nom, svg = ICONES[k]
+        out.append(f'<a href="{lien(u)}" target="_blank" rel="noopener" aria-label="Blue Sky sur {nom}" title="{nom}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">{svg}</svg></a>')
+    return f'<div class="{cls}">{"".join(out)}</div>' if out else ''
+
+
 # ---------- préparation du dossier ----------
 if os.path.isdir(OUT):
     shutil.rmtree(OUT)
@@ -119,6 +142,7 @@ def nav(cur):
 FOOT = f'''<footer>
   <div class="wrap">
     <span class="fl"><img src="/logo-blue-sky.png" alt="Blue Sky" height="34">© 2026 Blue Sky · Agence Média &amp; Événementiel</span>
+    {reseaux()}
     <span><a href="fidelite.html">Avantage Fidélité</a> · <a href="{WA}">{TEL}</a> · <a href="mailto:{MAIL}">{MAIL}</a></span>
   </div>
 </footer>
@@ -422,6 +446,7 @@ write('contact.html', head('Contact · Blue Sky', 'Contactez Blue Sky et demande
           <div><dt>WhatsApp</dt><dd><a href="{WA}">{TEL}</a></dd></div>
           <div><dt>E-mail</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd></div>
           <div><dt>Adresse</dt><dd>{e(SITE.get('adresse'))}</dd></div>
+          {('<div><dt>Suivez-nous</dt><dd>' + reseaux('social light') + '</dd></div>') if reseaux() else ''}
         </dl>
       </div>
       <form id="devisForm" novalidate>

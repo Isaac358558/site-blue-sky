@@ -1,9 +1,4 @@
 {
-  "whatsapp_affiche": "(+225) 07 48 05 99 26",
-  "whatsapp_numero": "2250748059926",
-  "email": "issiaka.krouman@gmail.com",
-  "email_commandes": "isaackrouman1@gmail.com",
-  "adresse": "Abidjan, Côte d'Ivoire",
   "accueil": {
     "surtitre": "Abidjan · Côte d'Ivoire",
     "titre": "Vos messages portés",
@@ -12,12 +7,12 @@
     "bouton_devis": "Demander gratuitement un devis",
     "bouton_fidelite": "Votre avantage Fidélité"
   },
+  "whatsapp_affiche": "(+225) 07 48 05 99 26",
+  "whatsapp_numero": "2250748059926",
+  "email": "issiaka.krouman@gmail.com",
+  "email_commandes": "isaackrouman1@gmail.com",
+  "adresse": "Abidjan · Côte d'Ivoire",
   "reseaux": {
-    "facebook": "https://www.facebook.com/profile.php?id=61576619446293",
-    "instagram": "",
-    "linkedin": "",
-    "tiktok": "",
-    "youtube": "",
-    "x": ""
+    "facebook": "https://www.facebook.com/profile.php?id=61576619446293"
   }
 }

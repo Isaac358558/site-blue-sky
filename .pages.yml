@@ -27,6 +27,16 @@ content:
       - { name: email, label: E-mail de contact, type: string }
       - { name: email_commandes, label: E-mail pour les commandes de livres, type: string }
       - { name: adresse, label: Adresse, type: string }
+      - name: reseaux
+        label: Réseaux sociaux (adresse complète de chaque page, vide = icône cachée)
+        type: object
+        fields:
+          - { name: facebook, label: "Facebook (ex. : https://www.facebook.com/blueskyagence)", type: string }
+          - { name: instagram, label: Instagram, type: string }
+          - { name: linkedin, label: LinkedIn, type: string }
+          - { name: tiktok, label: TikTok, type: string }
+          - { name: youtube, label: YouTube, type: string }
+          - { name: x, label: X (Twitter), type: string }
 
   - name: opportunites
     label: Opportunités à saisir (bande défilante)

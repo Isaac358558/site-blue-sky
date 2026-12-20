@@ -4,12 +4,15 @@
 Les textes se modifient dans Pages CMS (app.pagescms.org), qui écrit dans data/*.json.
 Netlify lance ce script à chaque modification (voir netlify.toml).
 """
-import json, os, shutil
+import json, os, re, shutil, unicodedata
+from email.utils import formatdate
 from html import escape
 from urllib.parse import quote
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ICI, 'public')
+# Adresse publique du site (Netlify fournit URL pendant la construction).
+BASE = os.environ.get('URL', 'https://blueskyagence.com').rstrip('/')
 
 
 def lire(nom):
@@ -98,7 +101,12 @@ def head(title, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
+<meta property="og:site_name" content="Blue Sky">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{BASE}/logo-blue-sky.png">
 <link rel="icon" href="/logo-blue-sky.png">
+<link rel="alternate" type="application/rss+xml" title="Blue Sky : News et offres" href="/flux.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -414,11 +422,16 @@ write('clients-partenaires.html', head('Clients et Partenaires · Blue Sky', CL.
 
 
 # ---------- News ----------
+def ancre(t):
+    t = unicodedata.normalize('NFKD', str(t or '')).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-') or 'article'
+
+
 def article(a):
     im = img(a.get('image'))
     vis_style = f' style="background:#010D49 url(\'{lien(im)}\') center/cover"' if im else ''
     more = f'<a href="{lien(a["lien"])}" style="font-weight:700;color:var(--sky)">En savoir plus →</a>' if a.get('lien') else ''
-    return f'''<article class="post{' has-img' if im else ''}"><div class="vis"{vis_style}><span>{e(a.get('categorie'))}</span></div><div class="txt"><time>{e(a.get('date'))}</time><h3>{e(a.get('titre'))}</h3><p>{e(a.get('texte'))}</p>{more}</div></article>'''
+    return f'''<article class="post{' has-img' if im else ''}" id="{ancre(a.get('titre'))}"><div class="vis"{vis_style}><span>{e(a.get('categorie'))}</span></div><div class="txt"><time>{e(a.get('date'))}</time><h3>{e(a.get('titre'))}</h3><p>{e(a.get('texte'))}</p>{more}</div></article>'''
 
 
 write('news.html', head('News · Blue Sky', "L'actualité de Blue Sky.") + nav('news') + page_head('News', "L'actualité de Blue Sky.", 'Nos nouveautés, nos événements et nos publications.') + f'''
@@ -475,5 +488,61 @@ write('contact.html', head('Contact · Blue Sky', 'Contactez Blue Sky et demande
   </section>
 </main>
 ''' + FOOT)
+
+# ---------- Flux RSS (publication automatique sur Facebook) ----------
+def absolu(v):
+    v = str(v or '').strip()
+    if not v or v.lower().startswith(('javascript:', 'data:')):
+        return ''
+    if v.startswith(('http://', 'https://')):
+        return v
+    return BASE + '/' + v.lstrip('/')
+
+
+def x(v):
+    return escape(str(v or ''), quote=True)
+
+
+def item(titre, texte, lien_page, guid, image=''):
+    im = absolu(image)
+    desc = x(texte)
+    encl = ''
+    if im:
+        desc = x(f'<p><img src="{x(im)}" alt=""></p>') + desc
+        ext = im.rsplit('.', 1)[-1].lower()
+        mime = {'png': 'image/png', 'webp': 'image/webp', 'gif': 'image/gif'}.get(ext, 'image/jpeg')
+        encl = f'<enclosure url="{x(im)}" length="0" type="{mime}"/>'
+    return f'''  <item>
+    <title>{x(titre)}</title>
+    <link>{x(lien_page)}</link>
+    <guid isPermaLink="false">{x(guid)}</guid>
+    <description>{desc}</description>{encl}
+  </item>
+'''
+
+
+items = []
+for a in lire('news').get('articles', []):
+    if not a.get('titre'):
+        continue
+    t = a['titre']
+    items.append(item(t, a.get('texte') or t, absolu(a.get('lien')) or f'{BASE}/news.html#{ancre(t)}', 'news-' + ancre(t), a.get('image')))
+for o in lire('opportunites').get('opportunites', []):
+    if not o.get('titre'):
+        continue
+    t = o['titre']
+    items.append(item(f"{t} : {o.get('texte') or ''}".strip(' :'), 'Toutes les infos sur notre site.', absolu(o.get('lien')) or BASE + '/', 'offre-' + ancre(t + ' ' + str(o.get('texte') or ''))))
+
+open(os.path.join(OUT, 'flux.xml'), 'w', encoding='utf-8').write(f'''<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+  <title>Blue Sky : News et offres</title>
+  <link>{BASE}/</link>
+  <description>L'actualité et les offres de Blue Sky, agence Média et Événementiel.</description>
+  <language>fr</language>
+  <lastBuildDate>{formatdate(usegmt=True)}</lastBuildDate>
+{''.join(items)}</channel>
+</rss>
+''')
 
 print('Site construit dans', OUT)

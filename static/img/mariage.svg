@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Mariages : deux alliances">
+<circle cx="200" cy="200" r="200" fill="#E3F6FE"/>
+<circle cx="165" cy="222" r="72" fill="none" stroke="#010D49" stroke-width="22"/>
+<circle cx="245" cy="222" r="72" fill="none" stroke="#05B6F2" stroke-width="22"/>
+<path d="M232 110 l13 -26 l13 26 l-13 14 z" fill="#05B6F2"/>
+<g fill="#010D49"><path d="M110 110 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z"/><path d="M300 300 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/></g>
+</svg>

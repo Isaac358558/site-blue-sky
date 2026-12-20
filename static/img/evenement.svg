@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Événementiel : pupitre de conférence">
+<circle cx="200" cy="200" r="200" fill="#fff"/>
+<path d="M200 40 L120 330 H280 Z" fill="#05B6F2" opacity=".18"/>
+<circle cx="200" cy="40" r="16" fill="#05B6F2"/>
+<g fill="#010D49">
+<rect x="130" y="196" width="140" height="24" rx="6"/>
+<path d="M146 220h108l-14 110h-80z"/>
+<rect x="110" y="326" width="180" height="16" rx="8"/>
+</g>
+<circle cx="200" cy="268" r="20" fill="#05B6F2"/>
+<g stroke="#010D49" stroke-width="7" stroke-linecap="round" fill="none"><path d="M176 196 L160 150"/><path d="M224 196 L240 150"/></g>
+<rect x="148" y="122" width="22" height="36" rx="11" fill="#05B6F2" transform="rotate(-18 159 140)"/>
+<rect x="230" y="122" width="22" height="36" rx="11" fill="#05B6F2" transform="rotate(18 241 140)"/>
+</svg>

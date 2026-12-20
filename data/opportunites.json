@@ -1,0 +1,24 @@
+{
+  "opportunites": [
+    {
+      "titre": "E-book disponible",
+      "texte": "« Les Pensées d'Isaac Krouman » à 2 000 FCFA",
+      "lien": "prestations.html#editions"
+    },
+    {
+      "titre": "Devis gratuit",
+      "texte": "pour toutes nos prestations, réponse rapide sur WhatsApp",
+      "lien": "contact.html"
+    },
+    {
+      "titre": "Programme Fidélité",
+      "texte": "découvrez nos packages et leurs avantages",
+      "lien": "fidelite.html"
+    },
+    {
+      "titre": "Bientôt",
+      "texte": "« Malick, l'enfant du silence »",
+      "lien": "news.html"
+    }
+  ]
+}

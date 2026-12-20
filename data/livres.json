@@ -1,0 +1,34 @@
+{
+  "livres": [
+    {
+      "titre": "Les Pensées d'Isaac Krouman",
+      "genre": "Carnet introspectif · Tome 1",
+      "statut": "Disponible · 2 000 FCFA",
+      "disponible": true,
+      "description": "L'autre regard sur ces vérités qui dérangent. Des pensées sur la solitude, le deuil, l'estime de soi, l'amour qui fait mal, la reconstruction et le silence.",
+      "couleur": "#14233A",
+      "couverture": "",
+      "bouton": "Commander l'e-book"
+    },
+    {
+      "titre": "Malick, l'enfant du silence",
+      "genre": "À paraître",
+      "statut": "À paraître",
+      "disponible": false,
+      "description": "Un livre pour briser le silence autour de la maltraitance infantile.",
+      "couleur": "#5B3A7A",
+      "couverture": "",
+      "bouton": ""
+    },
+    {
+      "titre": "Kanam FC",
+      "genre": "Scénario · Long métrage",
+      "statut": "En cours d'écriture",
+      "disponible": false,
+      "description": "La vie d'un club de football ivoirien, sa ferveur et ses coulisses. Devise du club : « Pour l'amour du beau jeu ».",
+      "couleur": "#0F6B4A",
+      "couverture": "",
+      "bouton": ""
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Netlify construit le site avec build.py (textes dans data/, modifiables avec Pages CMS).
+[build]
+  command = "python3 build.py"
+  publish = "public"

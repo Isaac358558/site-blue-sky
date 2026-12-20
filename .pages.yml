@@ -1,0 +1,212 @@
+# Espace d'administration Blue Sky (Pages CMS : https://app.pagescms.org)
+# Chaque enregistrement met le site à jour automatiquement (Netlify reconstruit en 1 à 2 minutes).
+media:
+  input: images
+  output: /images
+  categories: [image]
+
+content:
+  - name: site
+    label: Accueil et coordonnées
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: accueil
+        label: Bannière de l'accueil
+        type: object
+        fields:
+          - { name: surtitre, label: Petit texte au-dessus du titre, type: string }
+          - { name: titre, label: Titre (partie blanche), type: string }
+          - { name: titre_couleur, label: Titre (partie bleu ciel), type: string }
+          - { name: texte, label: Texte sous le titre, type: text }
+          - { name: bouton_devis, label: Texte du bouton devis, type: string }
+          - { name: bouton_fidelite, label: Texte du bouton fidélité, type: string }
+      - { name: whatsapp_affiche, label: "Numéro WhatsApp affiché (ex. : (+225) 07 48 05 99 26)", type: string }
+      - { name: whatsapp_numero, label: "Numéro WhatsApp pour les liens (chiffres seulement, avec 225)", type: string }
+      - { name: email, label: E-mail de contact, type: string }
+      - { name: email_commandes, label: E-mail pour les commandes de livres, type: string }
+      - { name: adresse, label: Adresse, type: string }
+
+  - name: opportunites
+    label: Opportunités à saisir (bande défilante)
+    type: file
+    path: data/opportunites.json
+    format: json
+    fields:
+      - name: opportunites
+        label: Opportunités
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Début en gras, type: string, required: true }
+          - { name: texte, label: Suite du texte, type: string }
+          - { name: lien, label: "Lien (ex. : contact.html, fidelite.html, news.html)", type: string }
+
+  - name: citations
+    label: Citations du jour
+    type: file
+    path: data/citations.json
+    format: json
+    fields:
+      - name: citations
+        label: Citations (une différente chaque jour)
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Citation (sans guillemets), type: text, required: true }
+          - { name: auteur, label: Auteur, type: string }
+
+  - name: agence
+    label: Agence – Genèse et Histoire
+    type: file
+    path: data/agence.json
+    format: json
+    fields:
+      - { name: titre, label: Grand titre de la page, type: string }
+      - { name: intro, label: Texte d'introduction, type: text }
+      - { name: histoire_titre, label: Titre de l'histoire, type: string }
+      - { name: histoire, label: Paragraphes de l'histoire, type: text, list: true }
+      - name: dates
+        label: Dates clés
+        type: object
+        list: true
+        fields:
+          - { name: annee, label: Année, type: string }
+          - { name: texte, label: Ce qui s'est passé, type: string }
+      - { name: equipe_titre, label: Titre de la partie Équipage, type: string }
+
+  - name: equipe
+    label: Agence – Équipage
+    type: file
+    path: data/equipe.json
+    format: json
+    fields:
+      - name: membres
+        label: Membres (le premier est affiché en grand)
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo (carrée de préférence), type: image }
+          - { name: nom, label: Nom, type: string, required: true }
+          - { name: fonction, label: Fonction, type: string }
+          - { name: presentation, label: Présentation (deux phrases), type: text }
+          - { name: whatsapp, label: "WhatsApp (chiffres, avec 225)", type: string }
+          - { name: email, label: E-mail, type: string }
+
+  - name: prestations
+    label: Nos prestations
+    type: file
+    path: data/prestations.json
+    format: json
+    fields:
+      - { name: titre, label: Grand titre de la page, type: string }
+      - { name: intro, label: Texte d'introduction, type: text }
+      - name: media
+        label: Pôle Média
+        type: object
+        fields:
+          - { name: texte, label: Présentation du pôle, type: text }
+          - name: services
+            label: Services
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Nom du service, type: string, required: true }
+              - { name: texte, label: Description, type: text }
+      - name: evenementiel
+        label: Pôle Événementiel
+        type: object
+        fields:
+          - { name: texte, label: Présentation du pôle, type: text }
+          - name: services
+            label: Services
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Nom du service, type: string, required: true }
+              - { name: texte, label: Description, type: text }
+      - { name: editions_texte, label: Présentation du pôle Éditions, type: text }
+
+  - name: livres
+    label: Éditions (livres)
+    type: file
+    path: data/livres.json
+    format: json
+    fields:
+      - name: livres
+        label: Livres
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string, required: true }
+          - { name: couverture, label: "Couverture (facultatif, format portrait)", type: image }
+          - { name: genre, label: "Genre (ex. : Roman, Tome 1)", type: string }
+          - { name: statut, label: "Statut (ex. : Disponible · 2 000 FCFA)", type: string }
+          - { name: disponible, label: Disponible à la vente, type: boolean }
+          - { name: description, label: Description, type: text }
+          - { name: bouton, label: "Texte du bouton de commande (vide = pas de bouton)", type: string }
+          - { name: couleur, label: "Couleur de la couverture si pas d'image (ex. : #14233A)", type: string }
+
+  - name: fidelite
+    label: Fidélité et packages
+    type: file
+    path: data/fidelite.json
+    format: json
+    fields:
+      - { name: titre, label: Grand titre de la page, type: string }
+      - { name: intro, label: Texte d'introduction, type: text }
+      - name: avantages
+        label: Avantages fidélité
+        type: object
+        list: true
+        fields:
+          - { name: icone, label: "Symbole dans la pastille (1 caractère : %, ★, 1…)", type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+      - { name: packages_texte, label: Texte au-dessus des packages, type: text }
+      - name: packages
+        label: Packages
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom du package, type: string, required: true }
+          - { name: etiquette, label: Étiquette (petit texte en haut), type: string }
+          - { name: pour_qui, label: Pour qui, type: text }
+          - { name: contenu, label: Ce qui est inclus, type: string, list: true }
+          - { name: prix, label: "Prix (ex. : 150 000 FCFA)", type: string }
+          - { name: mis_en_avant, label: Mettre en avant (carte bleu nuit), type: boolean }
+
+  - name: clients
+    label: Clients et Partenaires
+    type: file
+    path: data/clients.json
+    format: json
+    fields:
+      - { name: intro, label: Texte d'introduction, type: text }
+      - name: clients
+        label: Clients et partenaires
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom, type: string, required: true }
+          - { name: logo, label: Logo, type: image }
+          - { name: lien, label: Site Internet (facultatif), type: string }
+
+  - name: news
+    label: News
+    type: file
+    path: data/news.json
+    format: json
+    fields:
+      - name: articles
+        label: Articles (le premier s'affiche en premier)
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string, required: true }
+          - { name: date, label: "Date (ex. : Décembre 2026)", type: string }
+          - { name: categorie, label: Catégorie, type: string }
+          - { name: image, label: Image (facultatif), type: image }
+          - { name: texte, label: Texte, type: text }
+          - { name: lien, label: Lien « En savoir plus » (facultatif), type: string }

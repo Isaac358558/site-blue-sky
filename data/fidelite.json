@@ -1,0 +1,63 @@
+{
+  "titre": "Plus vous avancez avec nous, plus vous gagnez.",
+  "intro": "Nos clients fidèles profitent de packages complets et d'avantages réservés.",
+  "avantages": [
+    {
+      "icone": "%",
+      "titre": "Remise fidélité",
+      "texte": "-10 % sur chaque prestation à partir de la deuxième commande."
+    },
+    {
+      "icone": "1",
+      "titre": "Priorité de réservation",
+      "texte": "Vos dates passent en premier pour vos conférences, mariages et événements."
+    },
+    {
+      "icone": "★",
+      "titre": "Un interlocuteur unique",
+      "texte": "Une personne qui connaît votre dossier et vous répond directement sur WhatsApp."
+    }
+  ],
+  "packages_texte": "Chaque package peut être adapté à votre besoin. Le devis reste gratuit.",
+  "packages": [
+    {
+      "etiquette": "Média",
+      "nom": "Pack Visibilité",
+      "pour_qui": "Pour les entreprises et institutions qui veulent être présentes dans la presse, tout au long de l'année.",
+      "contenu": [
+        "Veille média continue",
+        "Revue de presse hebdomadaire",
+        "2 communiqués rédigés par mois",
+        "Relations avec les journalistes"
+      ],
+      "prix": "À définir",
+      "mis_en_avant": false
+    },
+    {
+      "etiquette": "Le plus complet",
+      "nom": "Pack Prise de parole",
+      "pour_qui": "Pour un lancement, une annonce ou une crise : votre message, bien préparé et bien relayé.",
+      "contenu": [
+        "Conférence de presse clé en main",
+        "Dossier et communiqué de presse",
+        "Coaching avant l'interview",
+        "Transcription et suivi des retombées"
+      ],
+      "prix": "À définir",
+      "mis_en_avant": true
+    },
+    {
+      "etiquette": "Événementiel",
+      "nom": "Pack Grand Jour",
+      "pour_qui": "Pour votre mariage ou votre événement privé, organisé de A à Z.",
+      "contenu": [
+        "Wedding planning complet",
+        "Choix et suivi des prestataires",
+        "Coordination le jour J",
+        "Afterwork ou réception sur demande"
+      ],
+      "prix": "À définir",
+      "mis_en_avant": false
+    }
+  ]
+}

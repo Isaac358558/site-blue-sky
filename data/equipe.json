@@ -1,0 +1,36 @@
+{
+  "membres": [
+    {
+      "nom": "Isaac Krouman",
+      "fonction": "Fondateur et directeur",
+      "presentation": "Journaliste pendant près de dix ans, dont plusieurs années comme chef du service Économie du quotidien L'Expression, puis attaché de presse et chargé de communication institutionnelle. Il a créé Blue Sky pour mettre cette expérience des médias et de l'événementiel au service des entreprises, des institutions et des particuliers.",
+      "photo": "",
+      "whatsapp": "2250748059926",
+      "email": "issiaka.krouman@gmail.com"
+    },
+    {
+      "nom": "Prénom Nom",
+      "fonction": "Fonction",
+      "presentation": "Deux phrases de présentation à compléter : parcours et rôle dans l'agence.",
+      "photo": "",
+      "whatsapp": "",
+      "email": ""
+    },
+    {
+      "nom": "Prénom Nom",
+      "fonction": "Fonction",
+      "presentation": "Deux phrases de présentation à compléter : parcours et rôle dans l'agence.",
+      "photo": "",
+      "whatsapp": "",
+      "email": ""
+    },
+    {
+      "nom": "Prénom Nom",
+      "fonction": "Fonction",
+      "presentation": "Deux phrases de présentation à compléter : parcours et rôle dans l'agence.",
+      "photo": "",
+      "whatsapp": "",
+      "email": ""
+    }
+  ]
+}

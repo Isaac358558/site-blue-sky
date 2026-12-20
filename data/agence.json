@@ -1,0 +1,25 @@
+{
+  "titre": "Une agence née dans les rédactions.",
+  "intro": "Blue Sky met l'expérience du journalisme et de la communication au service de votre image et de vos événements.",
+  "histoire_titre": "D'où vient Blue Sky",
+  "histoire": [
+    "Blue Sky est née de plus de dix ans passés dans les médias. Son fondateur, Isaac Krouman, a été journaliste, notamment chef du service Économie du quotidien L'Expression, avant de devenir attaché de presse et chargé de communication institutionnelle.",
+    "De ces années, il a retenu une conviction : un bon message mérite d'être porté plus haut. Blue Sky réunit donc deux métiers, le média (rédaction, veille, relations presse) et l'événementiel (conférences de presse, mariages, castings, afterworks), auxquels s'ajoutent les éditions de ses œuvres.",
+    "À compléter : année de création, premières missions, moments marquants."
+  ],
+  "dates": [
+    {
+      "annee": "20XX",
+      "texte": "Les débuts dans le journalisme."
+    },
+    {
+      "annee": "20XX",
+      "texte": "Attaché de presse et communication institutionnelle."
+    },
+    {
+      "annee": "20XX",
+      "texte": "Création de Blue Sky à Abidjan."
+    }
+  ],
+  "equipe_titre": "Les visages de Blue Sky"
+}

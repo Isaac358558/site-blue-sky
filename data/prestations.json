@@ -1,0 +1,55 @@
+{
+  "titre": "Trois pôles, un seul objectif.",
+  "intro": "Le média pour votre image, l'événementiel pour vos grands moments, et les éditions pour les œuvres de notre fondateur.",
+  "media": {
+    "texte": "Une équipe qui connaît les rédactions de l'intérieur. Nous écrivons pour vous, surveillons ce qui se dit de vous et vous aidons à prendre la parole.",
+    "services": [
+      {
+        "titre": "Rédaction sur commande",
+        "texte": "Articles, discours, communiqués, biographies, contenus web et réseaux sociaux."
+      },
+      {
+        "titre": "Veille média",
+        "texte": "Suivi de la presse, du web et des réseaux sur votre organisation, vos dirigeants et votre secteur."
+      },
+      {
+        "titre": "Revue de presse",
+        "texte": "Une synthèse claire et quotidienne de la presse écrite, en ligne et des alertes réseaux sociaux."
+      },
+      {
+        "titre": "Relations publiques",
+        "texte": "Communiqués, dossiers de presse, relations avec les journalistes et suivi des retombées."
+      },
+      {
+        "titre": "Coaching",
+        "texte": "Préparation aux interviews, prises de parole en public et passages radio ou télévision."
+      },
+      {
+        "titre": "Transcription",
+        "texte": "Transcription fidèle de conférences, interviews et réunions, prête à être publiée ou archivée."
+      }
+    ]
+  },
+  "evenementiel": {
+    "texte": "Du premier rendez-vous au dernier invité, nous prenons en charge la logistique, le protocole et la couverture médiatique de vos événements.",
+    "services": [
+      {
+        "titre": "Wedding planning",
+        "texte": "Organisation complète de votre mariage : prestataires, décoration, déroulé et coordination le jour J."
+      },
+      {
+        "titre": "Conférences de presse",
+        "texte": "Invitation des médias, dossier de presse, accueil, déroulé et suivi des retombées."
+      },
+      {
+        "titre": "Casting",
+        "texte": "Recherche et sélection de talents pour vos spots, films, défilés et événements."
+      },
+      {
+        "titre": "Afterwork",
+        "texte": "Des rencontres conviviales pour fédérer vos équipes ou réseauter avec vos partenaires."
+      }
+    ]
+  },
+  "editions_texte": "Les œuvres d'Isaac Krouman, fondateur de Blue Sky. Une écriture introspective qui regarde en face ce que l'on préfère taire."
+}

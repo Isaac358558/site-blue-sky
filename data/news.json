@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "titre": "Blue Sky lance son site",
+      "date": "Décembre 2026",
+      "categorie": "Agence",
+      "texte": "Retrouvez désormais en ligne nos prestations média et événementielles, notre équipe et nos publications.",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "« Les Pensées d'Isaac Krouman »",
+      "date": "Disponible",
+      "categorie": "Éditions",
+      "texte": "Le premier carnet introspectif d'Isaac Krouman est disponible en e-book à 2 000 FCFA.",
+      "image": "",
+      "lien": "prestations.html#editions"
+    },
+    {
+      "titre": "« Malick, l'enfant du silence »",
+      "date": "Bientôt",
+      "categorie": "À paraître",
+      "texte": "Un livre pour briser le silence autour de la maltraitance infantile. Sortie annoncée prochainement.",
+      "image": "",
+      "lien": ""
+    }
+  ]
+}

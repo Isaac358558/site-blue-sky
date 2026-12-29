@@ -1,28 +1,24 @@
 {
   "articles": [
     {
-      "titre": "Blue Sky lance son site",
+      "titre": "Certificats de conformité à Abidjan : Bureau Veritas tourne la page, ses salariés dans l’attente",
       "date": "Décembre 2026",
       "categorie": "Agence",
-      "texte": "Retrouvez désormais en ligne nos prestations média et événementielles, notre équipe et nos publications.",
-      "image": "",
-      "lien": ""
+      "image": "/images/Photo Bureau Véritas-1.webp",
+      "texte": "Selon nos informations, le géant français de la certification abandonnerait le programme ivoirien de contrôle des importations, trois ans et demi avant son terme. Que prévoit la convention signée avec l’État pour ceux qui le faisaient vivre ?\n\nPeu de consommateurs le connaissent, mais il les concerne tous. Le programme de Vérification de la Conformité, ou VOC, contrôle les marchandises avant leur départ pour la Côte d’Ivoire. Selon nos informations, Bureau Veritas, l’un des leaders mondiaux des essais, de l’inspection et de la certification, aurait rompu de façon unilatérale le contrat qui le lie, à ce titre, à l’État ivoirien.\nLe pari de juin 2025\n\nTout semblait pourtant réglé pour longtemps. Le 18 juin 2025, le Conseil des ministres reconduit le programme pour cinq ans avec les mêmes opérateurs : Bureau Veritas, Cotecna, Intertek et SGS. Le gouvernement salue alors des « résultats probants ». La mission est sensible. Avant l’embarquement, ces sociétés vérifient que les aliments, les cosmétiques, les jouets ou les appareils électriques destinés au marché ivoirien respectent les normes. Elles délivrent ensuite un certificat de conformité, à présenter à la douane. Dix-huit mois après cette reconduction, l’un des quatre opérateurs se retirerait.\n\nUne décision venue de France\n\nLe sort des salariés se serait joué loin d’Abidjan. Le 29 juillet 2026, Bureau Veritas, valeur du CAC 40, confirme à ses investisseurs qu’il va « sortir de l’intégralité du sous-segment à court terme ». Derrière ce vocabulaire financier, une activité entière disparaît : les services aux gouvernements, environ 185 millions d’euros de revenus en 2025. En avril, le groupe avait annoncé avoir relevé des irrégularités dans la zone Moyen-Orient et Afrique. Les documents que nous avons consultés ne citent pas la Côte d’Ivoire. Du Nigéria au Kenya, du Maroc à l’Égypte, Bureau Veritas se retire pays après pays. À ses clients, il promet un départ « dans le plus strict respect » de ses engagements contractuels.\n\nEt les salariés ?\n\nÀ Abidjan, des négociations seraient en cours sur leur situation, d’après une source proche du dossier. Nous n’avons pas pu consulter la convention signée avec Bureau Veritas. Prévoyait-elle le sort des salariés en cas de départ anticipé ? Un délai de prévenance ? Une garantie financière ? Si ces clauses existent, elles doivent s’appliquer. Si elles manquent, il faudra les écrire avant la prochaine signature. SGS, Cotecna et Intertek restent chargés de la même mission. Pour leurs salariés aussi, l’issue de la négociation aura valeur de test. Elle dira ce que pèse un contrat de travail quand une multinationale décide de tourner la page.\n"
     },
     {
       "titre": "« Les Pensées d'Isaac Krouman »",
       "date": "Disponible",
       "categorie": "Éditions",
       "texte": "Le premier carnet introspectif d'Isaac Krouman est disponible en e-book à 2 000 FCFA.",
-      "image": "",
       "lien": "prestations.html#editions"
     },
     {
       "titre": "« Malick, l'enfant du silence »",
       "date": "Bientôt",
       "categorie": "À paraître",
-      "texte": "Un livre pour briser le silence autour de la maltraitance infantile. Sortie annoncée prochainement.",
-      "image": "",
-      "lien": ""
+      "texte": "Un livre pour briser le silence autour de la maltraitance infantile. Sortie annoncée prochainement."
     }
   ]
 }
